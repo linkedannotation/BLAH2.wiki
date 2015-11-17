@@ -36,12 +36,11 @@ The only difference for XML semi-structured document is usage of xml parameter i
               <tr><td>male/famale</td><td>15/18</td></tr>
           </table>",
    "denotations": [
-      {"id": "T1", "span": {"xpath": "/table/tr[1]/td[1]", "begin": 0, "end": 9}, 
-"obj": "Header"},
-      {"id": "T2", "span": {"xpath": "/table/tr[1]/td[1]"}, "obj": "Stub"},
-      {"id": "T3", "span": {"xpath": "/table/tr[1]/td[2]"}, "obj": "Header"},
-      {"id": "T4", "span": {"xpath": "/table/tr[2]/td[1]"}, "obj": "Stub"},
-      {"id": "T5", "span": {"xpath": "/table/tr[2]/td[2]"}, "obj": "Data"},
+      {"id": "T1", "xpath": "/table/tr[1]/td[1]", "obj": "Header"},
+      {"id": "T2", "xpath": "/table/tr[1]/td[1]", "obj": "Stub"},
+      {"id": "T3","xpath": "/table/tr[1]/td[2]", "obj": "Header"},
+      {"id": "T4","xpath": "/table/tr[2]/td[1]", "obj": "Stub"},
+      {"id": "T5", "xpath": "/table/tr[2]/td[2]", "obj": "Data"},
    ],
    "relations": [
       {"id": "R1", "subj": "T4", "pred": "dataOfHeader", "obj": "T1"},
