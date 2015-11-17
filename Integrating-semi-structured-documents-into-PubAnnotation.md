@@ -28,7 +28,7 @@ Currently PubAnnotations looks like this:
 We want to allow backwards compatibility, so this schema should not change. However, json format for annotating XML documents will differ in some attributes.
 
 # Proposed schema for XML
-The only difference for XML semi-structured document is usage of xml parameter instead of text and span will have additional "xpath" attribute, while "begin" and "end" attributes may become optional for xml documents. 
+The only difference for XML semi-structured document is usage of xml parameter instead of text and span will  no more exist and span values and mapping of the xml element will be done using "xpath" attribute. 
 ```json
 {
    "xml": "<table>
@@ -52,3 +52,5 @@ The only difference for XML semi-structured document is usage of xml parameter i
 } 
 ```
 There is also modification attribute, but it is not showed in this example as it is same as in original modification. 
+
+PubAnnotation contain matching feature, so only relevant part of the XML document need to be added to the json annotation. Matching with relevant PMC document will be done by PubAnnotation automatically if the xml is sufficiently long (50+ characters). 
