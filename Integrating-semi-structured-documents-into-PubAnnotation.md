@@ -1,0 +1,24 @@
+# Introduction
+Currently PubAnnotation is able to annotate textual documents. PubAnnotation are allows to annotate denotations, relations and modifications in text. However, it is tricky to annotate semi-structured documents while preserving their structure. In this work we will mainly be looking at XML documents. Main motivation for annotating XML documents would be annotating tables which are using HTML-like structure and even figures if they can be retrieved in vector graphic format such as .svg. 
+
+#Current PubAnnotation schema
+
+Currently PubAnnotations looks like this:
+
+```{
+   "text": "IRF-4 expression in CML may be induced by IFN-α therapy",
+   "denotations": [
+      {"id": "T1", "span": {"begin": 0, "end": 5}, "obj": "Protein"},
+      {"id": "T2", "span": {"begin": 42, "end": 47}, "obj": "Protein"},
+      {"id": "E1", "span": {"begin": 6, "end": 16}, "obj": "Expression"},
+      {"id": "E2", "span": {"begin": 31, "end": 38}, "obj": "Regulation"}
+   ],
+   "relations": [
+      {"id": "R1", "subj": "T1", "pred": "themeOf", "obj": "E1"},
+      {"id": "R2", "subj": "E1", "pred": "themeOf", "obj": "E2"},
+      {"id": "R3", "subj": "T2", "pred": "causeOf", "obj": "E2"}
+   ],
+   "modifications": [
+      {"id": "M1", "pred": "Speculation", "obj": "E2"}
+   ]
+} ```
