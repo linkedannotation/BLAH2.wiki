@@ -41,7 +41,7 @@ The only difference for XML semi-structured document is usage of xml parameter i
       {"id": "T3","xpath": "/table/tr[1]/td[2]", "obj": "Header"},
       {"id": "T4","xpath": "/table/tr[2]/td[1]", "obj": "Stub"},
       {"id": "T5", "xpath": "/table/tr[2]/td[2]", "obj": "Data"},
-      {"id" : "T6","xpath": "substring(/table/tr[1]/td[1],string-length(/table/tr[1]/td[1])-3)", 
+      {"id" : "T6","xpath": "substring(/table/tr[1]/td[1],2,5)", 
 "obj": "substringEx"}
    ],
    "relations": [
