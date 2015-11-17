@@ -33,14 +33,16 @@ We want to allow backwards compatibility, so this schema should not change. Howe
 {
    "xml": "<table><tr><td>parameter</td><td>number</td></tr><tr><td>male/famale</td><td>15/18</td></tr></table>",
    "denotations": [
-      {"id": "T1", "span": {"xpath": "/table/tr/td[1]", "begin": 0, "end": 9}, "obj": "Header"},
-       {"id": "T2", "span": {"xpath": "/table/tr/td[2]"}, "obj": "Header"},
+      {"id": "T1", "span": {"xpath": "/table/tr[1]/td[1]", "begin": 0, "end": 9}, "obj": "Header"},
+      {"id": "T2", "span": {"xpath": "/table/tr[1]/td[1]"}, "obj": "Stub"},
+      {"id": "T3", "span": {"xpath": "/table/tr[1]/td[2]"}, "obj": "Header"},
+      {"id": "T4", "span": {"xpath": "/table/tr[2]/td[1]"}, "obj": "Stub"},
+      {"id": "T5", "span": {"xpath": "/table/tr[2]/td[2]"}, "obj": "Data"},
    ],
    "relations": [
-      {"id": "R1", "subj": "T1", "pred": "parameter", "obj": "T2"}
-   ],
-   "modifications": [
-      {"id": "M1", "pred": "Speculation", "obj": "E2"}
+      {"id": "R1", "subj": "T4", "pred": "dataOfHeader", "obj": "T1"},
+      {"id": "R2", "subj": "T5", "pred": "dataOfHeader", "obj": "T3"},
+      {"id": "R3", "subj": "T5", "pred": "dataOfStub", "obj": "T4"},
    ]
 } 
 ```
