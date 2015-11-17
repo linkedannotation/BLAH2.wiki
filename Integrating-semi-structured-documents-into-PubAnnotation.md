@@ -31,7 +31,10 @@ We want to allow backwards compatibility, so this schema should not change. Howe
 
 ```json
 {
-   "xml": "<table><tr><td>parameter</td><td>number</td></tr><tr><td>male/famale</td><td>15/18</td></tr></table>",
+   "xml": "<table>
+              <tr><td>parameter</td><td>number</td></tr>
+              <tr><td>male/famale</td><td>15/18</td></tr>
+          </table>",
    "denotations": [
       {"id": "T1", "span": {"xpath": "/table/tr[1]/td[1]", "begin": 0, "end": 9}, "obj": "Header"},
       {"id": "T2", "span": {"xpath": "/table/tr[1]/td[1]"}, "obj": "Stub"},
