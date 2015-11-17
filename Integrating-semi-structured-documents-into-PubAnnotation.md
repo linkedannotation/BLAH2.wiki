@@ -28,3 +28,19 @@ Currently PubAnnotations looks like this:
 We want to allow backwards compatibility, so this schema should not change. However, json format for annotating XML documents will differ in some attributes.
 
 # Proposed schema for XML
+
+```json
+{
+   "xml": "<table><tr><td>parameter</td><td>number</td></tr><tr><td>male/famale</td><td>15/18</td></tr></table>",
+   "denotations": [
+      {"id": "T1", "span": {"xpath": "/table/tr/td[1]", "begin": 0, "end": 9}, "obj": "Header"},
+       {"id": "T2", "span": {"xpath": "/table/tr/td[2]"}, "obj": "Header"},
+   ],
+   "relations": [
+      {"id": "R1", "subj": "T1", "pred": "parameter", "obj": "T2"}
+   ],
+   "modifications": [
+      {"id": "M1", "pred": "Speculation", "obj": "E2"}
+   ]
+} 
+```
