@@ -36,7 +36,8 @@ The only difference for XML semi-structured document is usage of xml parameter i
               <tr><td>male/famale</td><td>15/18</td></tr>
           </table>",
    "denotations": [
-      {"id": "T1", "span": {"xpath": "/table/tr[1]/td[1]", "begin": 0, "end": 9}, "obj": "Header"},
+      {"id": "T1", "span": {"xpath": "/table/tr[1]/td[1]", "begin": 0, "end": 9}, 
+"obj": "Header"},
       {"id": "T2", "span": {"xpath": "/table/tr[1]/td[1]"}, "obj": "Stub"},
       {"id": "T3", "span": {"xpath": "/table/tr[1]/td[2]"}, "obj": "Header"},
       {"id": "T4", "span": {"xpath": "/table/tr[2]/td[1]"}, "obj": "Stub"},
@@ -49,3 +50,4 @@ The only difference for XML semi-structured document is usage of xml parameter i
    ]
 } 
 ```
+There is also modification attribute, but it is not showed in this example as it is same as in original modification. 
