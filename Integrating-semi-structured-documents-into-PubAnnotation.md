@@ -5,7 +5,8 @@ Currently PubAnnotation is able to annotate textual documents. PubAnnotation are
 
 Currently PubAnnotations looks like this:
 
-```{
+```json
+{
    "text": "IRF-4 expression in CML may be induced by IFN-α therapy",
    "denotations": [
       {"id": "T1", "span": {"begin": 0, "end": 5}, "obj": "Protein"},
@@ -21,4 +22,5 @@ Currently PubAnnotations looks like this:
    "modifications": [
       {"id": "M1", "pred": "Speculation", "obj": "E2"}
    ]
-} ```
+} 
+```
