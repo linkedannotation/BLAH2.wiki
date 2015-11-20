@@ -127,7 +127,7 @@ Link to [Osiris corpus](https://sites.google.com/site/laurafurlongweb/databases-
 * gene: GENE|Genes & Molecular Sequences|T028|Gene or Genome
 * variant: ?
 
-##S800: 
+##S800 
 
 Link to [S800 corpus](http://species.jensenlab.org/)
 
