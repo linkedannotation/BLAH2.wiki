@@ -2,7 +2,7 @@
 
 ### Design of annotation system for semi-structured (XML and SVG) documents in PubAnnotation 
 
-https://github.com/linkedannotation/BLAH2/wiki/Integrating-semi-structured-documents-into-PubAnnotation
+https://github.com/linkedannotation/BLAH2/wiki/Enabling-annotation-of-semi-structured-(XML)-documents-using-PubAnnotation
 
 ### GATE2PubAnnotation
 *  Documentation page http://nikolamilosevic86.github.io/GATE2PubAnnotation/
