@@ -18,3 +18,6 @@ https://github.com/linkedannotation/BLAH2/wiki/Enabling-annotation-of-semi-struc
 
 ## Annotation Tool Interoperability with PubAnnotation
 * GitHub link: https://github.com/linkedannotation/BLAH2/wiki/AnnotationToolInteroperabilityWithPubAnnotation
+
+## PubAnnotation quality control & evaluation
+https://github.com/linkedannotation/BLAH2/wiki/PubAnnotationQualityControlEval
