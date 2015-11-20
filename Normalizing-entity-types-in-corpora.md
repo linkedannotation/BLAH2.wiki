@@ -4,6 +4,8 @@ Link to [UMLS semantic types](https://metamap.nlm.nih.gov/Docs/SemGroups_2013.tx
 
 ## AnEM
 
+Link to [AnEM corpus](http://www.nactem.ac.uk/anatomy/)
+
 * Cell: ANAT|Anatomy|T025|Cell
 * Pathological_formation: ?
 * Tissue: ANAT|Anatomy|T024|Tissue
@@ -18,6 +20,8 @@ Link to [UMLS semantic types](https://metamap.nlm.nih.gov/Docs/SemGroups_2013.tx
 
 ## BioInfer
 
+Link to [BioInfer corpus](http://mars.cs.utu.fi/BioInfer/)
+
 * Gene/protein/RNA: ?
 * Individual_protein: CHEM|Chemicals & Drugs|T116|Amino Acid, Peptide, or Protein
 * Gene: GENE|Genes & Molecular Sequences|T028|Gene or Genome
@@ -26,6 +30,8 @@ Link to [UMLS semantic types](https://metamap.nlm.nih.gov/Docs/SemGroups_2013.tx
 * DNA_family_or_group: ?
 
 ## CellFinder
+
+Link to [CellFinder corpus](https://www.informatik.hu-berlin.de/de/forschung/gebiete/wbi/resources/cellfinder)
 
 * CellType: ANAT|Anatomy|T025|Cell
 * Species: LIVB|Living Beings
@@ -39,12 +45,16 @@ Remarks:
 
 ## Drug-drug interaction (DDI) 
 
+Link to [DDI corpus](http://labda.inf.uc3m.es/doku.php?id=en:labda_ddicorpus)
+
 * group: CHEM|Chemicals & Drugs
 * drug (generic name): CHEM|Chemicals & Drugs
 * drug_n: CHEM|Chemicals & Drugs
 * brand (active substances not approved for human use, e.g., toxins, pesticides): CHEM|Chemicals & Drugs
 
 ## GeneTag
+
+Link to GeneTag corpus??
 
 * GENE: GENE|Genes & Molecular Sequences|T028|Gene or Genome
 * ALTGENE: GENE|Genes & Molecular Sequences|T028|Gene or Genome
@@ -53,7 +63,9 @@ Remarks:
 1. OpenAnnotation: attribute for alternative name
 2. PubMed: retrieve the PMIDs or does PubAnnotation automatically retrieve them?
 
-## Genia Ontology
+## Genia corpus
+
+Link to [Genia corpus](http://www.nactem.ac.uk/aNT/genia.html)
 
 * organism 
 ** multi_cell: LIVB|Living Beings|T204|Eukaryote
@@ -97,9 +109,13 @@ Remarks:
 
 ## IEPA
 
+Link to IEPA corpus?
+
 * Protein: CHEM|Chemicals & Drugs|T116|Amino Acid, Peptide, or Protein
 
 ## Linneaus
+
+Link to [Linneaus corpus](http://linnaeus.sourceforge.net/)
 
 * Species: LIVB|Living Beings
 
@@ -108,10 +124,14 @@ Remarks:
 
 ##Osiris
 
+Link to [Osiris corpus](https://sites.google.com/site/laurafurlongweb/databases-and-tools/corpora)
+
 * gene: GENE|Genes & Molecular Sequences|T028|Gene or Genome
 * variant: ?
 
 ##S800: 
+
+Link to [S800 corpus](http://species.jensenlab.org/)
 
 * Protistology: ?
 * Entomology: ?
@@ -127,10 +147,14 @@ Remarks:
 
 ## SNP Corpus
 
+Link to [SNP corpus](http://www.scai.fraunhofer.de/en/business-research-areas/bioinformatics/research-development/information-extraction-semantic-text-analysis/named-entity-recognition/snp-normalization-corpus.html)
+
 * NSM (nucleotide sequence mutations): ?
 * PSM (protein sequence mutations): ?
 
 ## Variome
+
+Link to [Variome](http://www.opennicta.com.au/home/health/variome)
 
 * disease: DISO|Disorders|T047|Disease or Syndrome
 * cohort-patient: ?
@@ -151,4 +175,3 @@ Remarks:
 * characteristic: 
 * Procedures: PROC|Procedures
 * Ph: ?
-
