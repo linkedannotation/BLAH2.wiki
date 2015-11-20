@@ -1,10 +1,10 @@
 # BLAH2 documentation on progress
 
-### Design of annotation system for semi-structured (XML and SVG) documents in PubAnnotation 
+## Design of annotation system for semi-structured (XML and SVG) documents in PubAnnotation 
 
 https://github.com/linkedannotation/BLAH2/wiki/Enabling-annotation-of-semi-structured-(XML)-documents-using-PubAnnotation
 
-### GATE2PubAnnotation
+## GATE2PubAnnotation
 *  Documentation page http://nikolamilosevic86.github.io/GATE2PubAnnotation/
 *  GitHub repo https://github.com/nikolamilosevic86/GATE2PubAnnotation
 
@@ -12,3 +12,6 @@ https://github.com/linkedannotation/BLAH2/wiki/Enabling-annotation-of-semi-struc
 
 * List of corpora
 * Normalization of entity types
+
+## MetaMap2PubAnnotation
+* GitHub link: https://github.com/nikolamilosevic86/MetaMap2PubAnnotation
