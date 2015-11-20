@@ -65,24 +65,26 @@ Remarks:
 
 Link to [Genia corpus](http://www.nactem.ac.uk/aNT/genia.html)
 
-organism:
+source, natural, organism:
 
 * multi_cell: LIVB|Living Beings|T204|Eukaryote
 * mono_cell: LIVB|Living Beings|T194|Archaeon
 * virus: LIVB|Living Beings|T005|Virus
 
-natural source:
+source, natural:
 
 * body_part: ANAT|Anatomy|T023|Body Part, Organ, or Organ Component, ANAT|Anatomy|T017|Anatomical Structure, ANAT|Anatomy|T029|Body Location or Region, ANAT|Anatomy|T030|Body Space or Junction, ANAT|Anatomy|T031|Body Substance, ANAT|Anatomy|T022|Body System
 * tissue: ANAT|Anatomy|T024|Tissue
 * cell_type: ANAT|Anatomy|T025|Cell
 * cell_component: ANAT|Anatomy|T026|Cell Component
 
-artificial source:
+source, artificial:
 
 * cell_line: ANAT|Anatomy|T025|Cell
 * other_artificial_source: ?
-protein:
+
+substance, compound, organic, amino_acid, protein:
+
 * protein_family_or_group: CHEM|Chemicals & Drugs|T116|Amino Acid, Peptide, or Protein
 * protein_complex: CHEM|Chemicals & Drugs|T116|Amino Acid, Peptide, or Protein
 * protein_molecule: CHEM|Chemicals & Drugs|T116|Amino Acid, Peptide, or Protein
@@ -91,31 +93,48 @@ protein:
 * protein_domain_or_region: CHEM|Chemicals & Drugs|T116|Amino Acid, Peptide, or Protein
 * protein_N/A: CHEM|Chemicals & Drugs|T116|Amino Acid, Peptide, or Protein
 
-amino acids: 
+substance, compound, organic, amino_acid: 
 
 * peptide: CHEM|Chemicals & Drugs|T116|Amino Acid, Peptide, or Protein
 * amino_acid_monomer: CHEM|Chemicals & Drugs|T116|Amino Acid, Peptide, or Protein
 
-DNA: 
+substance, compound, organic, nucleic_acid, DNA: 
 
 * DNA_domain_or_region
 * DNA_molecule: ?
 * DNA_family_or_group: ?
 * DNA_substructure: ?
 * DNA_N/A: ?
+
+substance, compound, organic, nucleic_acid, RNA:
+
+* RNA_domain_or_region
+* RNA_molecule: ?
+* RNA_family_or_group: ?
+* RNA_substructure: ?
+* RNA_N/A: ?
+
+substance, compound, organic, nucleic_acid:
+
 * nucleotide: CHEM|Chemicals & Drugs|T114|Nucleic Acid, Nucleoside, or Nucleotide
 * polynucleotide: ?
 
-organic:
+substance, compound, organic:
 
 * lipid: CHEM|Chemicals & Drugs|T119|Lipid
 * carbohydrate: CHEM|Chemicals & Drugs|T118|Carbohydrate
 * other_organic_compound: CHEM|Chemicals & Drugs|T109|Organic Chemical
 
-inorganic:
+substance, compound:
 
 * inorganic: CHEM|Chemicals & Drugs|T197|Inorganic Chemical
+
+substance:
+
 * atom: CHEM|Chemicals & Drugs|T196|Element, Ion, or Isotope
+
+root:
+
 * other_name: ?
 
 ## IEPA
