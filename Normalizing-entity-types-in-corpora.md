@@ -66,15 +66,20 @@ Remarks:
 Link to [Genia corpus](http://www.nactem.ac.uk/aNT/genia.html)
 
 organism:
+
 * multi_cell: LIVB|Living Beings|T204|Eukaryote
 * mono_cell: LIVB|Living Beings|T194|Archaeon
 * virus: LIVB|Living Beings|T005|Virus
+
 natural source:
+
 * body_part: ANAT|Anatomy|T023|Body Part, Organ, or Organ Component, ANAT|Anatomy|T017|Anatomical Structure, ANAT|Anatomy|T029|Body Location or Region, ANAT|Anatomy|T030|Body Space or Junction, ANAT|Anatomy|T031|Body Substance, ANAT|Anatomy|T022|Body System
 * tissue: ANAT|Anatomy|T024|Tissue
 * cell_type: ANAT|Anatomy|T025|Cell
 * cell_component: ANAT|Anatomy|T026|Cell Component
+
 artificial source:
+
 * cell_line: ANAT|Anatomy|T025|Cell
 * other_artificial_source: ?
 protein:
@@ -85,10 +90,14 @@ protein:
 * protein_substructure: CHEM|Chemicals & Drugs|T116|Amino Acid, Peptide, or Protein
 * protein_domain_or_region: CHEM|Chemicals & Drugs|T116|Amino Acid, Peptide, or Protein
 * protein_N/A: CHEM|Chemicals & Drugs|T116|Amino Acid, Peptide, or Protein
+
 amino acids: 
+
 * peptide: CHEM|Chemicals & Drugs|T116|Amino Acid, Peptide, or Protein
 * amino_acid_monomer: CHEM|Chemicals & Drugs|T116|Amino Acid, Peptide, or Protein
+
 DNA: 
+
 * DNA_domain_or_region
 * DNA_molecule: ?
 * DNA_family_or_group: ?
@@ -96,11 +105,15 @@ DNA:
 * DNA_N/A: ?
 * nucleotide: CHEM|Chemicals & Drugs|T114|Nucleic Acid, Nucleoside, or Nucleotide
 * polynucleotide: ?
+
 organic:
+
 * lipid: CHEM|Chemicals & Drugs|T119|Lipid
 * carbohydrate: CHEM|Chemicals & Drugs|T118|Carbohydrate
 * other_organic_compound: CHEM|Chemicals & Drugs|T109|Organic Chemical
+
 inorganic:
+
 * inorganic: CHEM|Chemicals & Drugs|T197|Inorganic Chemical
 * atom: CHEM|Chemicals & Drugs|T196|Element, Ion, or Isotope
 * other_name: ?
