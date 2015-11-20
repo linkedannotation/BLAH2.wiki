@@ -15,3 +15,6 @@ https://github.com/linkedannotation/BLAH2/wiki/Enabling-annotation-of-semi-struc
 
 ## MetaMap2PubAnnotation
 * GitHub link: https://github.com/nikolamilosevic86/MetaMap2PubAnnotation
+
+## Annotation Tool Interoperability with PubAnnotation
+* GitHub link: https://github.com/linkedannotation/BLAH2/wiki/AnnotationToolInteroperabilityWithPubAnnotation
