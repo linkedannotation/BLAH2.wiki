@@ -1,6 +1,4 @@
-# List of corpora
-
-Link to [UMLS semantic types](https://metamap.nlm.nih.gov/Docs/SemGroups_2013.txt)
+Mapping of the original entity types in the corpora to the [UMLS semantic types or groups](https://metamap.nlm.nih.gov/Docs/SemGroups_2013.txt).
 
 ## AnEM
 
