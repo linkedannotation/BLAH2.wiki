@@ -7,3 +7,7 @@ https://github.com/linkedannotation/BLAH2/wiki/Integrating-semi-structured-docum
 ### GATE2PubAnnotation
 *  Documentation page http://nikolamilosevic86.github.io/GATE2PubAnnotation/
 *  GitHub repo https://github.com/nikolamilosevic86/GATE2PubAnnotation
+
+### Integrating corpora into PubAnnotation 
+
+* Normalization of entity types
