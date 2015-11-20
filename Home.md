@@ -1,6 +1,6 @@
 # BLAH2 documentation on progress
 
-### Design of integration of annotation of semi-structured (XML and SVG) documents into PubAnnotation 
+### Design of annotation system for semi-structured (XML and SVG) documents in PubAnnotation 
 
 https://github.com/linkedannotation/BLAH2/wiki/Integrating-semi-structured-documents-into-PubAnnotation
 
