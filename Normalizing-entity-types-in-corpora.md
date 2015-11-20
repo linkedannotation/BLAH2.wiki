@@ -173,14 +173,3 @@ Link to [Variome](http://www.opennicta.com.au/home/health/variome)
 * characteristic: 
 * Procedures: PROC|Procedures
 * Ph: ?
-
-{|
-|Orange
-|Apple
-|-
-|Bread
-|Pie
-|-
-|Butter
-|Ice cream 
-|}
