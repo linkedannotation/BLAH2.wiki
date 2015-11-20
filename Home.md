@@ -21,3 +21,5 @@ https://github.com/linkedannotation/BLAH2/wiki/Enabling-annotation-of-semi-struc
 
 ## PubAnnotation quality control & evaluation
 https://github.com/linkedannotation/BLAH2/wiki/PubAnnotationQualityControlEval
+
+## Semantic Integration of Lexical Resources
