@@ -8,6 +8,7 @@ https://github.com/linkedannotation/BLAH2/wiki/Enabling-annotation-of-semi-struc
 *  Documentation page http://nikolamilosevic86.github.io/GATE2PubAnnotation/
 *  GitHub repo https://github.com/nikolamilosevic86/GATE2PubAnnotation
 
-### Integrating corpora into PubAnnotation 
+## Integrating corpora into PubAnnotation 
 
+* List of corpora
 * Normalization of entity types
