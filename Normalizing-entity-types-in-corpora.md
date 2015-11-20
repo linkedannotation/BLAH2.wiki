@@ -66,9 +66,9 @@ Remarks:
 Link to [Genia corpus](http://www.nactem.ac.uk/aNT/genia.html)
 
 * organism 
-** multi_cell: LIVB|Living Beings|T204|Eukaryote
-** mono_cell: LIVB|Living Beings|T194|Archaeon
-** virus: LIVB|Living Beings|T005|Virus
+- multi_cell: LIVB|Living Beings|T204|Eukaryote
+- mono_cell: LIVB|Living Beings|T194|Archaeon
+- virus: LIVB|Living Beings|T005|Virus
 * natural source
 ** body_part: ANAT|Anatomy|T023|Body Part, Organ, or Organ Component, ANAT|Anatomy|T017|Anatomical Structure, ANAT|Anatomy|T029|Body Location or Region, ANAT|Anatomy|T030|Body Space or Junction, ANAT|Anatomy|T031|Body Substance, ANAT|Anatomy|T022|Body System
 ** tissue: ANAT|Anatomy|T024|Tissue
