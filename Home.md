@@ -11,7 +11,7 @@ https://github.com/linkedannotation/BLAH2/wiki/Enabling-annotation-of-semi-struc
 ## Integrating corpora into PubAnnotation 
 
 * List of corpora
-* Normalization of entity types
+* [Normalization of entity types](https://github.com/linkedannotation/BLAH2/wiki/Normalizing-entity-types-in-corpora)
 
 ## MetaMap2PubAnnotation
 * GitHub link: https://github.com/nikolamilosevic86/MetaMap2PubAnnotation
