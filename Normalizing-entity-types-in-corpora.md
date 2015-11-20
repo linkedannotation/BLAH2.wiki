@@ -28,6 +28,13 @@ Link to [UMLS semantic types](https://metamap.nlm.nih.gov/Docs/SemGroups_2013.tx
 Remarks:
 1. Missing type for cell lines in UMLS, there is also no standard database/terminology for cell lines, but Cellosaurus (08/July/15) is a decent alternative.
 
+## Drug-drug interaction (DDI) 
+
+* group: CHEM|Chemicals & Drugs
+* drug (generic name): CHEM|Chemicals & Drugs
+* drug_n: CHEM|Chemicals & Drugs
+* brand (active substances not approved for human use, e.g., toxins, pesticides): CHEM|Chemicals & Drugs
+
 ## GeneTag
 
 * GENE: GENE|Genes & Molecular Sequences|T028|Gene or Genome
@@ -37,8 +44,56 @@ Remarks:
 1. OpenAnnotation: attribute for alternative name
 2. PubMed: retrieve the PMIDs or does PubAnnotation automatically retrieve them?
 
+## Linneaus
 
+* Species: LIVB|Living Beings
 
+Remarks:
+1. Check each annotation (NCBI) in UMLS and get the respective semantic type.
 
+##Osiris
 
+* gene: GENE|Genes & Molecular Sequences|T028|Gene or Genome
+* variant: ?
+
+##S800: 
+
+* Protistology: ?
+* Entomology: ?
+* Virology: LIVB|Living Beings|T005|Virus
+* Bacteriology: LIVB|Living Beings|T007|Bacterium
+* Zoology: LIVB|Living Beings|T011|Amphibian, LIVB|Living Beings|T008|Animal, LIVB|Living Beings|T012|Bird, LIVB|Living Beings|T013|Fish, LIVB|Living Beings|T015|Mammal, LIVB|Living Beings|T014|Reptile, LIVB|Living Beings|T010|Vertebrate
+* Mycology: LIVB|Living Beings|T004|Fungus
+* Botany: LIVB|Living Beings|T002|Plant
+* Medicine: ? LIVB|Living Beings|T016|Human, LIVB|Living Beings|T101|Patient or Disabled Group
+
+Remarks:
+1. Check each annotation (NCBI) in UMLS and get the respective semantic type.
+
+## SNP Corpus
+
+* NSM (nucleotide sequence mutations): ?
+* PSM (protein sequence mutations): ?
+
+## Variome
+
+* disease: DISO|Disorders|T047|Disease or Syndrome
+* cohort-patient: ?
+* body-part: ANAT|Anatomy|T023|Body Part, Organ, or Organ Component
+* gene: GENE|Genes & Molecular Sequences|T028|Gene or Genome
+* Disorder: ?
+* mutation: ?
+* Concepts_Ideas: ?
+* Anatomy: ? ANAT|Anatomy|T017|Anatomical Structure
+* size: ?
+* Living_Beings: LIVB|Living Beings
+* Physiology: ?
+* age: ?
+* Phenomena: PHEN|Phenomena
+* ethnicity: ?
+* Chemicals_Drugs: CHEM|Chemicals & Drugs
+* gender: ?
+* characteristic: 
+* Procedures: PROC|Procedures
+* Ph: ?
 
