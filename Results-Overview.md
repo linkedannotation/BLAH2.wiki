@@ -2,21 +2,23 @@
 Name | # abstracts | Status
 -----|-------------|-------
 [CellFinder](http://pubannotation.org/projects/CellFinder) | ? | 10 papers
-RelNA |
+[RelNA](http://pubannotation.org/projects/relna) | 140 abs. | Done
 [SPECIES800](http://pubannotation.org/projects/SPECIES800) | 800 abs. | Done
-PathNERGold |
+[PathNERGold](http://pubannotation.org/projects/PathNERGold) | ? | 0
 [WikiPainGoldStandard](http://pubannotation.org/projects/WikiPainGoldStandard) | ? | 5 papers
-BioSEM |
 
 ## Automatic annotation
-EVEX (on the way)
-PIR (agreed)
+* EVEX (on the way)
+* Peregrine (tested)
+* PIR (agreed)
 
 ## Tool interoperability
-LanBridge
-Gate2PubAnnotation
-TagTog
-Nanotate
-GraphAnnotator
+* LanBridge
+* Gate2PubAnnotation
+* MetaMap2PubAnnotation
+* TagTog
+* Nanotate
+* GraphAnnotator
 
 ## Learning tools
+* DNorm training
