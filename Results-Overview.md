@@ -1,10 +1,12 @@
 ## Manual annotation
-CellFinder
-RelNA
-SPECIES800
-PathNERGold
-WikiPainGoldStandard
-BioSEM
+Name | # abstracts | Status
+-----|-------------|-------
+[CellFinder](http://pubannotation.org/projects/CellFinder) | ? | 10 papers
+RelNA |
+[SPECIES800](http://pubannotation.org/projects/SPECIES800) | 800 abs. | Done
+PathNERGold |
+[WikiPainGoldStandard](http://pubannotation.org/projects/WikiPainGoldStandard) | ? | 5 papers
+BioSEM |
 
 ## Automatic annotation
 EVEX (on the way)
