@@ -11,6 +11,7 @@ Name | # abstracts | Status
 * EVEX (on the way)
 * Peregrine (tested)
 * PIR (agreed)
+* [tagtog](https://www.tagtog.net)
 
 ## Tool interoperability
 * LanBridge
@@ -19,6 +20,7 @@ Name | # abstracts | Status
 * [tagtog](https://www.tagtog.net)
 * Nanotate
 * GraphAnnotator
+* [JBioC -- BioC implementation in Java via maven](https://github.com/tagtog/JBioC)
 
 ## Learning tools
 * DNorm training
