@@ -2,7 +2,7 @@
 Name | # abstracts | Status
 -----|-------------|-------
 [CellFinder](http://pubannotation.org/projects/CellFinder) | ? | 10 papers
-[RelNA](http://pubannotation.org/projects/relna) | 140 abs. | Done
+[relna](http://pubannotation.org/projects/relna) | 150 abs. | Done
 [SPECIES800](http://pubannotation.org/projects/SPECIES800) | 800 abs. | Done
 [PathNERGold](http://pubannotation.org/projects/PathNERGold) | ? | 0
 [WikiPainGoldStandard](http://pubannotation.org/projects/WikiPainGoldStandard) | ? | 5 papers
@@ -16,7 +16,7 @@ Name | # abstracts | Status
 * LanBridge
 * Gate2PubAnnotation
 * MetaMap2PubAnnotation
-* TagTog
+* [tagtog](https://www.tagtog.net)
 * Nanotate
 * GraphAnnotator
 
