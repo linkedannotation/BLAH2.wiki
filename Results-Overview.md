@@ -11,7 +11,7 @@ Name | # abstracts | Status
 * EVEX (on the way)
 * Peregrine (tested)
 * PIR (agreed)
-* [tagtog](https://www.tagtog.net)
+* [tagtog](https://github.com/tagtog/tagtog-doc/wiki/API-documents-v0.1)
 
 ## Tool interoperability
 * LanBridge
