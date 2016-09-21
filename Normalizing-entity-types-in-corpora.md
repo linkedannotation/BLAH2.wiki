@@ -1,5 +1,7 @@
 Mapping of the original entity types in the corpora to the [UMLS semantic types or groups](https://metamap.nlm.nih.gov/Docs/SemGroups_2013.txt).
 
+Some of the corpora can be visualized at the .
+
 ## AnEM
 
 Link to [AnEM corpus](http://www.nactem.ac.uk/anatomy/)
